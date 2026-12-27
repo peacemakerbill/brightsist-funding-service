@@ -1,4 +1,4 @@
-app = "brightforth-funding-service"
+app = "brightsist-funding-service"
 primary_region = "jnb"
 
 [build]

@@ -11,14 +11,14 @@ spec:
     matchLabels: {app: funding}
   template:
     metadata:
-      labels: {app: funding, app.kubernetes.io/part-of: brightforth}
+      labels: {app: funding, app.kubernetes.io/part-of: brightsist}
     spec:
       enableServiceLinks: false
       automountServiceAccountToken: false
       securityContext: {runAsNonRoot: true, runAsUser: 65534, runAsGroup: 65534, fsGroup: 65534}
       containers:
         - name: funding
-          image: brightforth/brightforth-funding:local
+          image: brightsist/brightsist-funding:local
           imagePullPolicy: IfNotPresent
           ports:
             - {containerPort: 9104}

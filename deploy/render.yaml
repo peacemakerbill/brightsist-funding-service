@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: brightforth-funding-service
+    name: brightsist-funding-service
     runtime: docker
     dockerfilePath: ./Dockerfile
     dockerContext: .

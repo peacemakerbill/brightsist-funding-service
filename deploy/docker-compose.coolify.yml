@@ -1,5 +1,5 @@
 services:
-  brightforth-funding-service:
+  brightsist-funding-service:
     build:
       context: ..
     env_file:
